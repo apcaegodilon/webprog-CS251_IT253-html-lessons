@@ -16,15 +16,15 @@ body {
     'main'
     'facts'
     'footer';
-  background-color: white;
+  background-color: rgb(44, 9, 9);
   gap: 10px;  
 }
 
 .header {
   grid-area: header;
-  background-color: purple;
+  background-color: rgb(95, 42, 95);
   text-align: center;
-  color: #ffffff;
+  color: #7e4444;
 }
 
 .header > h1 {
@@ -44,8 +44,8 @@ body {
 .menu li {
   padding: 8px;
   margin-bottom: 7px;
-  background-color: #33b5e5;
-  color: #ffffff;
+  background-color: #0b801a;
+  color: #e20909;
 }
 
 .menu li:hover {
