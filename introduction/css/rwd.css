@@ -16,7 +16,6 @@
   .gallery-card    { grid-area: gallery; }
 }
 
-/* Photo Gallery Styles */
 .gallery-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
