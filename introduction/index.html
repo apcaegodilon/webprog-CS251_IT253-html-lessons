@@ -117,49 +117,17 @@
                 </ol>
             </section>
 
-            <!-- My Photo Gallery Section -->
+            <!-- Photo Gallery Section -->
             <section id="gallery" class="bento-card gallery-card">
-                <div class="d-flex justify-content-between align-items-center mb-3">
-                    <span class="section-tag">Photo Gallery 📸</span>
-                    <span class="text-muted small">Click any slot to add a photo</span>
-                </div>
+                <span class="section-tag mb-3">Photo Gallery 📸</span>
 
                 <div class="gallery-grid">
-                    <label class="photo-slot">
-                        <input type="file" accept="image/*" hidden onchange="previewPhoto(this)">
-                        <img src="" alt="Gallery Photo 1" class="d-none">
-                        <span class="slot-placeholder">+ Add Photo 1</span>
-                    </label>
-
-                    <label class="photo-slot">
-                        <input type="file" accept="image/*" hidden onchange="previewPhoto(this)">
-                        <img src="" alt="Gallery Photo 2" class="d-none">
-                        <span class="slot-placeholder">+ Add Photo 2</span>
-                    </label>
-
-                    <label class="photo-slot">
-                        <input type="file" accept="image/*" hidden onchange="previewPhoto(this)">
-                        <img src="" alt="Gallery Photo 3" class="d-none">
-                        <span class="slot-placeholder">+ Add Photo 3</span>
-                    </label>
-
-                    <label class="photo-slot">
-                        <input type="file" accept="image/*" hidden onchange="previewPhoto(this)">
-                        <img src="" alt="Gallery Photo 4" class="d-none">
-                        <span class="slot-placeholder">+ Add Photo 4</span>
-                    </label>
-
-                    <label class="photo-slot">
-                        <input type="file" accept="image/*" hidden onchange="previewPhoto(this)">
-                        <img src="" alt="Gallery Photo 5" class="d-none">
-                        <span class="slot-placeholder">+ Add Photo 5</span>
-                    </label>
-
-                    <label class="photo-slot">
-                        <input type="file" accept="image/*" hidden onchange="previewPhoto(this)">
-                        <img src="" alt="Gallery Photo 6" class="d-none">
-                        <span class="slot-placeholder">+ Add Photo 6</span>
-                    </label>
+                    <img src="Self1.jpg" alt="Self1" class="gallery-img">
+                    <img src="Self2.jpg" alt="Self2" class="gallery-img">
+                    <img src="Self3.jpg" alt="Self3" class="gallery-img">
+                    <img src="Self4.jpg" alt="Self4" class="gallery-img">
+                    <img src="Self5.jpg" alt="Self5" class="gallery-img">
+                    <img src="Self6.jpg" alt="Self6" class="gallery-img">
                 </div>
             </section>
 
@@ -168,22 +136,5 @@
     </div>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-    <script>
-        function previewPhoto(input) {
-            if (input.files && input.files[0]) {
-                const reader = new FileReader();
-                const slot = input.parentElement;
-                const img = slot.querySelector('img');
-                const placeholder = slot.querySelector('.slot-placeholder');
-
-                reader.onload = function (e) {
-                    img.src = e.target.result;
-                    img.classList.remove('d-none');
-                    placeholder.classList.add('d-none');
-                };
-                reader.readAsDataURL(input.files[0]);
-            }
-        }
-    </script>
 </body>
 </html>
